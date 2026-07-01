@@ -1,0 +1,70 @@
+.landing-page {
+  padding: 16px 0;
+}
+
+.feed-header {
+  margin-bottom: 24px;
+  padding: 0 16px;
+}
+
+.feed-header h1 {
+  font-size: 24px;
+  margin-bottom: 16px;
+}
+
+.feed-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  padding-bottom: 4px;
+}
+
+.tab {
+  padding: 8px 16px;
+  border: 1px solid #d1d5db;
+  background: white;
+  cursor: pointer;
+  border-radius: 20px;
+  font-size: 14px;
+  white-space: nowrap;
+  transition: all 0.3s;
+}
+
+.tab.active {
+  background-color: #2563eb;
+  color: white;
+  border-color: #2563eb;
+}
+
+/* Mobile-first grid: single column */
+.feed-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  padding: 0 16px;
+}
+
+/* Tablet and above: two columns */
+@media (min-width: 640px) {
+  .feed-grid {
+    grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+    gap: 24px;
+  }
+
+  .feed-header {
+    padding: 0;
+  }
+}
+
+/* Desktop: larger max-width */
+@media (min-width: 1024px) {
+  .feed-grid {
+    gap: 30px;
+  }
+
+  .feed-header h1 {
+    font-size: 32px;
+  }
+}

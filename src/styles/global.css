@@ -1,0 +1,24 @@
+/* ... existing styles ... */
+
+/* Ensure images don't overflow */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Smooth scrolling for the whole page */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Better touch targets for mobile */
+button, 
+.btn,
+a {
+  min-height: 44px; /* Apple's recommended touch target size */
+}
+
+/* Prevent horizontal scroll on mobile */
+body {
+  overflow-x: hidden;
+}

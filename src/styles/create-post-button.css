@@ -1,0 +1,14 @@
+.create-post-button {
+  display: inline-block;
+  padding: 10px 24px;
+  background: #2563eb;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: background 0.3s;
+}
+
+.create-post-button:hover {
+  background: #1d4ed8;
+}
